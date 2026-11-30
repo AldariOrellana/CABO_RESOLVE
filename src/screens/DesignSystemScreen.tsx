@@ -1,4 +1,3 @@
-
 import { View } from 'react-native';
 
 import { DesignSystemDemo } from '@/components/ui/DesignSystemDemo';

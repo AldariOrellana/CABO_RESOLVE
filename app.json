@@ -21,11 +21,10 @@
       "softwareKeyboardLayoutMode": "resize"
     },
     "web": {
-      "output": "server",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
@@ -34,10 +33,17 @@
           "imageWidth": 76
         }
       ],
-      "expo-sqlite"
+      "expo-sqlite",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Permitir que CABO Resolve use la cámara para adjuntar fotos a los casos.",
+          "photosPermission": "Permitir que CABO Resolve seleccione fotos para adjuntarlas a los casos.",
+          "microphonePermission": false
+        }
+      ]
     ],
     "experiments": {
-      "typedRoutes": true,
       "reactCompiler": true
     }
   }

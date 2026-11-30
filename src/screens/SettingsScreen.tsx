@@ -1,13 +1,6 @@
-
 import { useState } from 'react';
 
-import {
-    Pressable,
-    ScrollView,
-    StyleSheet,
-    Text,
-    View,
-} from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
 import { Ionicons } from '@expo/vector-icons';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -28,10 +21,7 @@ export default function SettingsScreen() {
 
   return (
     <SafeAreaView
-      style={[
-        styles.safeArea,
-        { backgroundColor: colors.background },
-      ]}
+      style={[styles.safeArea, { backgroundColor: colors.background }]}
       edges={['top', 'left', 'right']}
     >
       {mostrarComponentes ? (
@@ -49,28 +39,12 @@ export default function SettingsScreen() {
               },
             ]}
           >
-            <Ionicons
-              name="arrow-back-outline"
-              size={24}
-              color={colors.primary}
-            />
+            <Ionicons name="arrow-back-outline" size={24} color={colors.primary} />
 
             <View style={styles.backTextContainer}>
-              <Text
-                style={[
-                  styles.backTitle,
-                  { color: colors.text },
-                ]}
-              >
-                Componentes UI
-              </Text>
+              <Text style={[styles.backTitle, { color: colors.text }]}>Componentes UI</Text>
 
-              <Text
-                style={[
-                  styles.backSubtitle,
-                  { color: colors.textSecondary },
-                ]}
-              >
+              <Text style={[styles.backSubtitle, { color: colors.textSecondary }]}>
                 Volver a Configuración
               </Text>
             </View>
@@ -86,33 +60,14 @@ export default function SettingsScreen() {
           keyboardShouldPersistTaps="handled"
         >
           <View style={styles.header}>
-            <Text
-              style={[
-                styles.title,
-                { color: colors.text },
-              ]}
-            >
-              Configuración
-            </Text>
+            <Text style={[styles.title, { color: colors.text }]}>Configuración</Text>
 
-            <Text
-              style={[
-                styles.description,
-                { color: colors.textSecondary },
-              ]}
-            >
+            <Text style={[styles.description, { color: colors.textSecondary }]}>
               Personaliza la apariencia y preferencias de CABO Resolve.
             </Text>
           </View>
 
-          <Text
-            style={[
-              styles.sectionTitle,
-              { color: colors.text },
-            ]}
-          >
-            Apariencia
-          </Text>
+          <Text style={[styles.sectionTitle, { color: colors.text }]}>Apariencia</Text>
 
           <View
             style={[
@@ -124,39 +79,20 @@ export default function SettingsScreen() {
             ]}
           >
             <View style={styles.cardHeading}>
-              <View
-                style={[
-                  styles.iconBox,
-                  { backgroundColor: colors.input },
-                ]}
-              >
+              <View style={[styles.iconBox, { backgroundColor: colors.input }]}>
                 <Ionicons
-                  name={
-                    resolvedTheme === 'dark'
-                      ? 'moon-outline'
-                      : 'sunny-outline'
-                  }
+                  name={resolvedTheme === 'dark' ? 'moon-outline' : 'sunny-outline'}
                   size={22}
                   color={colors.primary}
                 />
               </View>
 
               <View style={styles.headingText}>
-                <Text
-                  style={[
-                    styles.cardTitle,
-                    { color: colors.text },
-                  ]}
-                >
+                <Text style={[styles.cardTitle, { color: colors.text }]}>
                   Tema de la aplicación
                 </Text>
 
-                <Text
-                  style={[
-                    styles.cardDescription,
-                    { color: colors.textSecondary },
-                  ]}
-                >
+                <Text style={[styles.cardDescription, { color: colors.textSecondary }]}>
                   {modoActual}
                 </Text>
               </View>
@@ -164,25 +100,13 @@ export default function SettingsScreen() {
 
             <AppThemeSelector />
 
-            <Text
-              style={[
-                styles.note,
-                { color: colors.textSecondary },
-              ]}
-            >
-              La preferencia se guarda automáticamente y se mantiene
-              cuando vuelves a abrir la aplicación.
+            <Text style={[styles.note, { color: colors.textSecondary }]}>
+              La preferencia se guarda automáticamente y se mantiene cuando vuelves a abrir la
+              aplicación.
             </Text>
           </View>
 
-          <Text
-            style={[
-              styles.sectionTitle,
-              { color: colors.text },
-            ]}
-          >
-            Desarrollo
-          </Text>
+          <Text style={[styles.sectionTitle, { color: colors.text }]}>Desarrollo</Text>
 
           <Pressable
             onPress={() => setMostrarComponentes(true)}
@@ -197,44 +121,19 @@ export default function SettingsScreen() {
               },
             ]}
           >
-            <View
-              style={[
-                styles.iconBox,
-                { backgroundColor: colors.input },
-              ]}
-            >
-              <Ionicons
-                name="color-palette-outline"
-                size={23}
-                color={colors.primary}
-              />
+            <View style={[styles.iconBox, { backgroundColor: colors.input }]}>
+              <Ionicons name="color-palette-outline" size={23} color={colors.primary} />
             </View>
 
             <View style={styles.navigationText}>
-              <Text
-                style={[
-                  styles.cardTitle,
-                  { color: colors.text },
-                ]}
-              >
-                Componentes UI
-              </Text>
+              <Text style={[styles.cardTitle, { color: colors.text }]}>Componentes UI</Text>
 
-              <Text
-                style={[
-                  styles.cardDescription,
-                  { color: colors.textSecondary },
-                ]}
-              >
+              <Text style={[styles.cardDescription, { color: colors.textSecondary }]}>
                 Prueba botones, campos, selectores y calendarios.
               </Text>
             </View>
 
-            <Ionicons
-              name="chevron-forward-outline"
-              size={21}
-              color={colors.textSecondary}
-            />
+            <Ionicons name="chevron-forward-outline" size={21} color={colors.textSecondary} />
           </Pressable>
         </ScrollView>
       )}
